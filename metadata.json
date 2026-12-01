@@ -1,0 +1,6 @@
+{
+  "name": "MaCare Watch",
+  "description": "Offline-capable postpartum vital-sign monitoring, deterministic rule-based alerting, and store-and-forward SMS clinic dashboard for low-resource maternity settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
